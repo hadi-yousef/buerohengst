@@ -4,6 +4,51 @@ Lokale Büro-KI ohne Cloud für macOS (Apple Silicon): liest neue Post von selbs
 
 > **English summary:** Local-first, zero-cloud office document & mail assistant built with zero npm dependencies (Node.js ≥ 22). Uses a local OpenAI-compatible LLM (e.g. `mlx-lm` or LM Studio) + Apple Vision OCR to classify incoming mail/PDFs/scans, validates dates, amounts, and IBAN checksums in code, guards against prompt injection, organizes files into folders/dossiers, and exposes a read-only MCP server.
 
+## So sieht es aus
+
+Aufnahmen aus dem Demo-Modus (`node werkzeuge/demo.mjs`) mit erfundenen Beispieldaten, im Hell- und Dunkelmodus.
+
+**Post: Ordner, Akten und was gerade Aufmerksamkeit braucht**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/post-uebersicht-dunkel.png">
+  <img alt="Post: Ordner, Akten und was gerade Aufmerksamkeit braucht" src="docs/bilder/post-uebersicht-hell.png" width="900">
+</picture>
+
+**Tabelle Rechnungen: offen, überfällig, fällig in 7 Tagen, mit IBAN-Prüfung**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/post-rechnungen-dunkel.png">
+  <img alt="Tabelle Rechnungen: offen, überfällig, fällig in 7 Tagen, mit IBAN-Prüfung" src="docs/bilder/post-rechnungen-hell.png" width="900">
+</picture>
+
+**Ordner Rechnungen mit Schriftstück, Betrag, Frist und Zahlung vormerken**
+
+<picture>
+  <img alt="Ordner Rechnungen mit Schriftstück, Betrag, Frist und Zahlung vormerken" src="docs/bilder/post-dokument-hell.png" width="900">
+</picture>
+
+**Lager: Messungen, Lehrfilme und Pläne mit Stand**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/lager-dunkel.png">
+  <img alt="Lager: Messungen, Lehrfilme und Pläne mit Stand" src="docs/bilder/lager-hell.png" width="900">
+</picture>
+
+**Assets: Bilder, 3D-Modelle, Klang und Dokumente**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/assets-dunkel.png">
+  <img alt="Assets: Bilder, 3D-Modelle, Klang und Dokumente" src="docs/bilder/assets-hell.png" width="900">
+</picture>
+
+**3D-Bühne: Bauteil als glTF, drehbar, mit Ankern**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/assets-3d-dunkel.png">
+  <img alt="3D-Bühne: Bauteil als glTF, drehbar, mit Ankern" src="docs/bilder/assets-3d-hell.png" width="900">
+</picture>
+
 ## Grundsätze
 
 - **Nichts verlässt den Rechner.** Das Sprachmodell läuft lokal, der Server hört ausschließlich auf `127.0.0.1`.
