@@ -8,6 +8,10 @@ Lokale Büro-KI ohne Cloud für macOS (Apple Silicon): liest neue Post von selbs
 
 Aufnahmen aus dem Demo-Modus (`node werkzeuge/demo.mjs`) mit erfundenen Beispieldaten, im Hell- und Dunkelmodus.
 
+**Rundgang in 37 Sekunden** ([als Video, MP4](docs/video/rundgang.mp4))
+
+<img alt="Rundgang durch Post, Tabellen, Lager, Assets und 3D-Bühne" src="docs/bilder/rundgang.gif" width="800">
+
 **Post: Ordner, Akten und was gerade Aufmerksamkeit braucht**
 
 <picture>
