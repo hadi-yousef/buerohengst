@@ -1,0 +1,16 @@
+{
+  "titel": "Gasrechnung 3. Quartal",
+  "absender": "Energie Talheim",
+  "art": "rechnung",
+  "quelle": "brief",
+  "eingang": "2026-10-15T11:00",
+  "stand": "erledigt",
+  "betraege": [
+    {
+      "was": "Rechnungsbetrag",
+      "betrag": 64.1,
+      "faellig": "2026-10-30"
+    }
+  ],
+  "text": "Gasrechnung Juli bis September 2026\nRechnungsbetrag € 64,10, fällig am 30.10.2026."
+}

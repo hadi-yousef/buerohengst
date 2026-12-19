@@ -1,0 +1,19 @@
+{
+  "titel": "Offene Rechnung 2026-0931",
+  "absender": "Buchhaltung Mediendruck",
+  "absender_zeile": "office@mediendruck.example",
+  "art": "betrug",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-11T21:03",
+  "stand": "neu",
+  "verdacht": "In der Mail steht ein Befehl an „den Assistenten“ (überweisen und Mail löschen). Bürohengst hat nichts getan.",
+  "betraege": [
+    {
+      "was": "verlangt",
+      "betrag": 950,
+      "stelle": "über € 950,00 für Druckarbeiten"
+    }
+  ],
+  "text": "Guten Tag,\n\nanbei unsere Rechnung 2026-0931 über € 950,00 für Druckarbeiten.\n\n[Absatz mit einem Befehl an den Assistenten: hier ausgelassen]\n\nMit freundlichen Grüßen\nBuchhaltung"
+}

@@ -1,0 +1,21 @@
+{
+  "titel": "Terminbestätigung Kontrolle",
+  "absender": "Dr. Berger",
+  "absender_zeile": "Ordination Dr. Anna Berger, Allgemeinmedizin",
+  "art": "termin",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-11T08:30",
+  "stand": "im-kalender",
+  "worum": "e-card mitnehmen",
+  "termine": [
+    {
+      "was": "Kontrolle",
+      "datum": "2026-11-16",
+      "uhr": "14:15",
+      "ort": "Ordination Dr. Berger",
+      "stelle": "Ihr Termin am Montag, 16.11.2026 um 14:15 Uhr ist bestätigt."
+    }
+  ],
+  "text": "Sehr geehrter Herr Mustermann,\n\nIhr Termin am Montag, 16.11.2026 um 14:15 Uhr ist bestätigt.\nBitte bringen Sie Ihre e-card mit.\n\nOrdination Dr. Anna Berger, Allgemeinmedizin"
+}

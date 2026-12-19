@@ -1,0 +1,22 @@
+{
+  "titel": "Stromrechnung Oktober 2026",
+  "absender": "Stadtwerke Talheim",
+  "absender_zeile": "rechnung@stadtwerke-talheim.example",
+  "art": "rechnung",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-12T09:02",
+  "datum": "2026-11-11",
+  "worum": "Strom vom 01.10. bis 31.10.2026",
+  "stand": "neu",
+  "betraege": [
+    {
+      "was": "Rechnungsbetrag",
+      "betrag": 87.4,
+      "faellig": "2026-11-28",
+      "iban": "AT26 1234 5000 0011 8842",
+      "stelle": "Rechnungsbetrag: € 87,40 (inkl. 20 % USt.)"
+    }
+  ],
+  "text": "Sehr geehrter Herr Mustermann,\n\nanbei erhalten Sie Ihre Rechnung für den Zeitraum 01.10.2026 bis 31.10.2026.\nRechnungsnummer ST-2026-118842\n\nRechnungsbetrag: € 87,40 (inkl. 20 % USt.)\nBitte überweisen Sie den Betrag bis 28.11.2026 auf\nIBAN AT26 1234 5000 0011 8842, Verwendungszweck ST-2026-118842.\n\nMit freundlichen Grüßen\nIhre Stadtwerke Talheim"
+}

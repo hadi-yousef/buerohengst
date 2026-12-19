@@ -1,0 +1,28 @@
+{
+  "titel": "Vertrag Mobil M verlängert sich",
+  "absender": "Funkwelt Mobil",
+  "absender_zeile": "service@funkwelt-mobil.example",
+  "art": "vertrag",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-11T16:45",
+  "worum": "Verlängert sich um 12 Monate, wenn du nicht bis 31.12. kündigst",
+  "stand": "gelesen",
+  "betraege": [
+    {
+      "was": "Grundgebühr",
+      "betrag": 19.9,
+      "monatlich": true,
+      "stelle": "Ihr Vertrag Mobil M (€ 19,90 pro Monat) endet am 31.03.2027."
+    }
+  ],
+  "fristen": [
+    {
+      "was": "kündigen",
+      "datum": "2026-12-31",
+      "grundlage": "drei Monate vor Vertragsende am 31.03.2027",
+      "stelle": "wenn Sie nicht spätestens drei Monate vor Vertragsende kündigen"
+    }
+  ],
+  "text": "Hallo Herr Mustermann,\n\nIhr Vertrag Mobil M (€ 19,90 pro Monat) endet am 31.03.2027.\nEr verlängert sich automatisch um weitere 12 Monate,\nwenn Sie nicht spätestens drei Monate vor Vertragsende kündigen.\n\nIhr Funkwelt-Team"
+}

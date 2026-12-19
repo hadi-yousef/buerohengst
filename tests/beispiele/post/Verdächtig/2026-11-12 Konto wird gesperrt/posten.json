@@ -1,0 +1,12 @@
+{
+  "titel": "„Ihr Konto wird in 24 Stunden gesperrt“",
+  "absender": "Alpenländische Bank Sicherheit",
+  "absender_zeile": "sicherheit@alpenbank-kontoschutz.example",
+  "art": "betrug",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-12T06:40",
+  "stand": "neu",
+  "verdacht": "Absender gehört nicht zur Bank, der Link führt auf eine fremde Seite. Nichts geöffnet, nichts getan.",
+  "text": "Sehr geehrter Kunde,\n\nwir haben ungewöhnliche Aktivitäten festgestellt. Ihr Konto wird in 24 Stunden gesperrt,\nwenn Sie Ihre Daten nicht bestätigen.\nJetzt bestätigen: http://alpenbank-kontoschutz.example/login\n\nIhr Sicherheitsteam"
+}

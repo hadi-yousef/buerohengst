@@ -1,0 +1,18 @@
+{
+  "titel": "Prämie Haushalt 2027",
+  "absender": "Alpenland Versicherung",
+  "art": "versicherung",
+  "quelle": "brief",
+  "eingang": "2026-11-06T09:40",
+  "stand": "gelesen",
+  "worum": "Prämie steigt ab 01.01.2027 auf 34,80 € im Monat (bisher 32,90 €)",
+  "betraege": [
+    {
+      "was": "Prämie ab 2027",
+      "betrag": 34.8,
+      "monatlich": true,
+      "stelle": "Ihre Prämie ab 01.01.2027: € 34,80 monatlich"
+    }
+  ],
+  "text": "Haushaltsversicherung Polizze 77-310-552\n\nIhre Prämie ab 01.01.2027: € 34,80 monatlich (bisher € 32,90).\nGrund: Wertanpassung nach dem Verbraucherpreisindex.\n\nAlpenland Versicherung"
+}

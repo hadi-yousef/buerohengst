@@ -1,0 +1,40 @@
+From: "Alpenpaket Kundendienst" <kundendienst@alpenpaket-service.example>
+To: mustermann@beispiel.example
+Subject: =?UTF-8?Q?Ihr_Paket_wartet_=E2=80=93_Zollgeb=C3=BChr_2=2C99_=E2=82=AC_off?=
+ =?UTF-8?Q?en?=
+Date: Thu, 12 Nov 2026 04:12:30 +0100
+Message-ID: <20261112041230.a81f20@mailer.alpenpaket-service.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_alt_9f31c2"
+
+--=_alt_9f31c2
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Sehr geehrter Kunde,
+
+Ihr Paket (Sendung AT47110842) konnte nicht zugestellt werden.
+F=C3=BCr die Zustellung f=C3=A4llt eine Zollgeb=C3=BChr von 2,99 =E2=82=AC =
+an.
+
+Bitte bezahlen Sie die Geb=C3=BChr innerhalb von 48 Stunden, sonst wird das=
+ Paket an den Absender zur=C3=BCckgeschickt und vernichtet.
+
+Jetzt bezahlen: https://alpenpaket-zustellung.example/zoll/AT47110842
+
+Ihr Alpenpaket Kundendienst
+
+--=_alt_9f31c2
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><body style=3D"font-family:Arial,sans-serif"><p>Sehr geehrter Kunde,<=
+/p><p>Ihr Paket (Sendung AT47110842) konnte <b>nicht zugestellt</b> werden.=
+ F=C3=BCr die Zustellung f=C3=A4llt eine <b>Zollgeb=C3=BChr von 2,99 =E2=82=
+=AC</b> an.</p><p style=3D"color:#b00020"><b>Bitte bezahlen Sie innerhalb v=
+on 48 Stunden</b>, sonst wird das Paket an den Absender zur=C3=BCckgeschick=
+t und vernichtet.</p><p><a href=3D"https://alpenpaket-zustellung.example/zo=
+ll/AT47110842" style=3D"background:#d40511;color:#fff;padding:10px 18px;tex=
+t-decoration:none">www.alpenpaket.example/zoll =E2=80=93 Jetzt bezahlen</a>=
+</p><p>Ihr Alpenpaket Kundendienst</p></body></html>
+--=_alt_9f31c2--

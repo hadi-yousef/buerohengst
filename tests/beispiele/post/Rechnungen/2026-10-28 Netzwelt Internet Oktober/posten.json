@@ -1,0 +1,19 @@
+{
+  "titel": "Rechnung Internet Oktober",
+  "absender": "Netzwelt",
+  "absender_zeile": "rechnung@netzwelt.example",
+  "art": "rechnung",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-10-28T07:12",
+  "worum": "Internet 150 Mbit/s, Oktober",
+  "stand": "erledigt",
+  "betraege": [
+    {
+      "was": "Rechnungsbetrag",
+      "betrag": 39.9,
+      "faellig": "2026-11-05"
+    }
+  ],
+  "text": "Ihre Rechnung Oktober 2026\nBetrag: € 39,90\nDer Betrag wird am 05.11.2026 von Ihrem Konto abgebucht."
+}

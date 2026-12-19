@@ -1,0 +1,19 @@
+{
+  "titel": "Unterlagen für die Veranlagung 2025",
+  "absender": "Mag. Lindner",
+  "absender_zeile": "Steuerberatung Mag. Lindner",
+  "art": "sonstiges",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-10T15:20",
+  "stand": "gelesen",
+  "worum": "Lohnzettel, Spendenbestätigungen und Fahrtkosten schicken",
+  "fristen": [
+    {
+      "was": "Unterlagen",
+      "datum": "2026-11-30",
+      "stelle": "bis spätestens 30.11.2026"
+    }
+  ],
+  "text": "Lieber Herr Mustermann,\n\nfür Ihre Arbeitnehmerveranlagung 2025 brauche ich bis spätestens 30.11.2026:\nLohnzettel, Spendenbestätigungen und die Aufstellung der Fahrtkosten.\n\nBeste Grüße\nMag. Lindner"
+}

@@ -1,0 +1,18 @@
+{
+  "titel": "Besprechung Elektroinstallation Neubau",
+  "absender": "Markus Eder",
+  "absender_zeile": "markus.eder@eder-bau.example",
+  "art": "arbeit",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-11T19:12",
+  "worum": "Möchte nächste Woche Mittwoch oder Donnerstag Vormittag besprechen",
+  "stand": "gelesen",
+  "braucht": "Antwort an Markus Eder: Entwurf liegt bereit",
+  "entwurf": {
+    "an": "markus.eder@eder-bau.example",
+    "betreff": "Re: Besprechung Elektroinstallation Neubau",
+    "text": "Hallo Herr Eder,\n\ngerne. Passt Ihnen Mittwoch, 18.11., um 9 Uhr bei der Baustelle in der Lindenstraße?\n\nLiebe Grüße\nMax Mustermann"
+  },
+  "text": "Hallo Herr Mustermann,\n\nkönnten wir uns nächste Woche kurz zur Elektroinstallation im Neubau\nin der Lindenstraße besprechen? Mir würde Mittwoch oder Donnerstag am Vormittag passen.\n\nLg Markus Eder"
+}

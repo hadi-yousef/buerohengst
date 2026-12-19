@@ -1,0 +1,19 @@
+{
+  "titel": "Betriebskostenabrechnung 2025",
+  "absender": "Hausverwaltung Gruber",
+  "art": "sonstiges",
+  "quelle": "brief",
+  "eingang": "2026-11-09T10:00",
+  "stand": "gelesen",
+  "worum": "Nachzahlung für Top 7",
+  "betraege": [
+    {
+      "was": "Nachzahlung",
+      "betrag": 212.35,
+      "faellig": "2026-12-15",
+      "iban": "AT67 3200 0000 1144 6720",
+      "stelle": "Nachzahlung Top 7: € 212,35"
+    }
+  ],
+  "text": "Betriebskostenabrechnung 2025\nHaus Lindenstraße 4\n\nNachzahlung Top 7: € 212,35\nfällig am 15.12.2026 auf IBAN AT67 3200 0000 1144 6720\n\nHausverwaltung Gruber"
+}

@@ -1,0 +1,20 @@
+{
+  "titel": "Honorar-Angebot Erklärung 2025",
+  "absender": "Mag. Lindner",
+  "absender_zeile": "Steuerberatung Mag. Lindner",
+  "art": "sonstiges",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-10-30T11:05",
+  "stand": "gelesen",
+  "worum": "Pauschale für die Arbeitnehmerveranlagung 2025",
+  "betraege": [
+    {
+      "was": "Honorar (Angebot)",
+      "art": "betrag",
+      "betrag": 180,
+      "stelle": "Pauschalhonorar: € 180,00"
+    }
+  ],
+  "text": "Lieber Herr Mustermann,\n\nfür Ihre Arbeitnehmerveranlagung 2025 biete ich an:\nPauschalhonorar: € 180,00\nDie Rechnung kommt nach Abschluss.\n\nBeste Grüße\nMag. Lindner"
+}

@@ -1,0 +1,19 @@
+{
+  "titel": "Kanal- und Müllgebühren Q4",
+  "absender": "Gemeindeamt Talheim",
+  "art": "behoerde",
+  "quelle": "brief",
+  "eingang": "2026-11-09T12:00",
+  "worum": "Vorschreibung Oktober bis Dezember",
+  "stand": "vorgemerkt",
+  "betraege": [
+    {
+      "was": "Gebühren",
+      "betrag": 96.5,
+      "faellig": "2026-11-15",
+      "iban": "AT45 2060 0000 0021 5935",
+      "stelle": "gesamt € 96,50, fällig am 15.11.2026"
+    }
+  ],
+  "text": "Vorschreibung 4. Quartal 2026\nKanalbenützungsgebühr € 61,20\nMüllgebühr € 35,30\ngesamt € 96,50, fällig am 15.11.2026\nIBAN AT45 2060 0000 0021 5935"
+}

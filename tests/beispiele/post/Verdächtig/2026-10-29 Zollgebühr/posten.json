@@ -1,0 +1,12 @@
+{
+  "titel": "Zollgebühr offen: 2,99 €",
+  "absender": "Paketdienst",
+  "absender_zeile": "info@paket-zoll-service.example",
+  "art": "betrug",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-10-29T13:13",
+  "stand": "abgelegt",
+  "verdacht": "Typische Betrugsmail mit Bezahl-Link.",
+  "text": "Ihr Paket wartet. Zahlen Sie die Zollgebühr von 2,99 € unter dem folgenden Link."
+}

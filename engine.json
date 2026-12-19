@@ -1,0 +1,74 @@
+{
+  "name": "Bürohengst",
+  "kurz": "Büro-KI, die auf dem Mac läuft: liest Mails, Briefe, Scans und Dokumente von selbst, sortiert sie in Ordner und führt Rechnungen, Belege, Abos und Fristen in Tabellen, ohne Cloud.",
+  "version": "0.1.0",
+  "lizenz": "Apache-2.0",
+  "port": 3600,
+  "ordner": {
+    "lager": "lager",
+    "assets": "assets",
+    "lernen": "lernen",
+    "ablage": "ablage"
+  },
+  "lager": {
+    "zahl": "Umfang"
+  },
+  "bereiche": [
+    {
+      "id": "lager",
+      "name": "Lager",
+      "symbol": "warehouse",
+      "taste": 1
+    },
+    {
+      "id": "assets",
+      "name": "Assets",
+      "symbol": "box",
+      "taste": 2
+    },
+    {
+      "id": "werkstatt",
+      "name": "Werkstatt",
+      "symbol": "hammer",
+      "taste": 3
+    },
+    {
+      "id": "post",
+      "name": "Post",
+      "symbol": "inbox",
+      "taste": 4
+    },
+    {
+      "id": "berichte",
+      "name": "Berichte",
+      "symbol": "file-text",
+      "taste": 5
+    }
+  ],
+  "paket": {
+    "kennung": "io.github.kaiser-hadi.buerohengst",
+    "frueher": {
+      "kennung": [
+        "local.buerohengst.app"
+      ],
+      "daten": [
+        "Bürohengst",
+        "Buerohengst"
+      ]
+    }
+  },
+  "datei": {
+    "gesperrt": [
+      "buerohengst"
+    ]
+  },
+  "pflicht": {
+    "probeUmgebung": {
+      "ENGINE_ABLAGE_ORDNER": "ablage",
+      "ENGINE_BUEROHENGST_ORDNER": "buerohengst",
+      "ENGINE_SCHLUESSEL_ORDNER": "schluessel",
+      "ENGINE_DOWNLOADS_ORDNER": "downloads",
+      "ENGINE_OHNE_NETZ": true
+    }
+  }
+}

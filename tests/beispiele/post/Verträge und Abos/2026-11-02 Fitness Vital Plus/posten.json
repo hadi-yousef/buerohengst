@@ -1,0 +1,19 @@
+{
+  "titel": "Mitgliedsbeitrag ab Jänner",
+  "absender": "Fitness Vital Plus",
+  "art": "vertrag",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-02T18:20",
+  "stand": "gelesen",
+  "worum": "Beitrag steigt ab 01.01.2027 auf 49,90 € im Monat",
+  "betraege": [
+    {
+      "was": "Beitrag",
+      "betrag": 49.9,
+      "monatlich": true,
+      "stelle": "beträgt Ihr Mitgliedsbeitrag € 49,90 pro Monat"
+    }
+  ],
+  "text": "Lieber Herr Mustermann,\n\nab 01.01.2027 beträgt Ihr Mitgliedsbeitrag € 49,90 pro Monat.\nDanke, dass Sie bei uns trainieren!\n\nIhr Team von Fitness Vital Plus"
+}

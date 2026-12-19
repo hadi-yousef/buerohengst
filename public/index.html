@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de" data-design="apple">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine</title>
+<link rel="icon" href="favicon.png">
+<script src="fenster.js"></script>
+<link rel="stylesheet" href="engine.css">
+<link rel="stylesheet" href="design-apple.css">
+<link rel="stylesheet" href="assets.css">
+<link rel="stylesheet" href="websites.css">
+<link rel="stylesheet" href="vorlage.css">
+<script type="importmap">{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }</script>
+<link rel="stylesheet" href="buerohengst.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top" id="top">
+    <div class="ampel" id="ampel"><i></i><i></i><i></i></div>
+    <div class="top-links" id="top-links"></div>
+    <div class="top-rechts" id="top-rechts"></div>
+  </header>
+  <div class="mitte" id="mitte">
+    <section class="feld" id="links"></section>
+    <section class="feld" id="mmitte"></section>
+    <section class="feld" id="rechts"></section>
+  </div>
+  <footer class="seiten" id="seiten">
+    <div class="st-l" id="st-l"></div>
+    <nav class="pages" id="pages"></nav>
+    <div class="st-r" id="st-r"></div>
+  </footer>
+</div>
+<script type="module" src="engine.js"></script>
+<script type="module" src="neuladen.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "titel": "Rechnung Service VW Caddy",
+  "absender": "Kfz-Werkstatt Huber",
+  "absender_zeile": "office@kfz-huber.example",
+  "art": "rechnung",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-05T14:31",
+  "datum": "2026-11-05",
+  "worum": "Jahresservice mit Pickerl-Überprüfung",
+  "stand": "vorgemerkt",
+  "betraege": [
+    {
+      "was": "Rechnungsbetrag",
+      "betrag": 312,
+      "faellig": "2026-11-19",
+      "iban": "AT96 3500 0000 0312 0044",
+      "stelle": "Gesamt: € 312,00"
+    }
+  ],
+  "text": "Grüß Gott Herr Mustermann,\n\ndanke für Ihren Auftrag. Für das Jahresservice mit §57a-Überprüfung verrechnen wir:\nArbeitszeit und Material € 260,00\nUSt. 20 % € 52,00\nGesamt: € 312,00\nZahlbar bis 19.11.2026 auf AT96 3500 0000 0312 0044.\n\nKfz-Werkstatt Huber",
+  "protokoll": [
+    {
+      "zeit": "2026-11-06T08:10:00.000Z",
+      "wer": "Nutzer",
+      "was": "Stand gelesen → vorgemerkt"
+    }
+  ]
+}

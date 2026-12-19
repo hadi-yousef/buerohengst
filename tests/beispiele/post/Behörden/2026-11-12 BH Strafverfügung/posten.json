@@ -1,0 +1,30 @@
+{
+  "titel": "Strafverfügung VA-2026/88213",
+  "absender": "BH Talheim",
+  "absender_zeile": "Bezirkshauptmannschaft Talheim",
+  "art": "behoerde",
+  "quelle": "scan",
+  "eingang": "2026-11-12T08:14",
+  "datum": "2026-11-10",
+  "worum": "Geschwindigkeit um 21 km/h überschritten (B 158, 28.10.2026)",
+  "stand": "neu",
+  "braucht": "Einspruch oder zahlen? Du entscheidest.",
+  "betraege": [
+    {
+      "was": "Strafe",
+      "betrag": 70,
+      "faellig": "2026-12-08",
+      "iban": "AT26 4510 0000 0260 4913",
+      "stelle": "Geldstrafe: € 70,00"
+    }
+  ],
+  "fristen": [
+    {
+      "was": "Einspruch",
+      "datum": "2026-11-24",
+      "grundlage": "zwei Wochen ab Zustellung am 10.11.2026",
+      "stelle": "Einspruch binnen zwei Wochen ab Zustellung"
+    }
+  ],
+  "text": "Strafverfügung\nZahl VA-2026/88213\nZugestellt am 10.11.2026\n\nSie haben am 28.10.2026 um 17:42 Uhr auf der B 158 die\nzulässige Höchstgeschwindigkeit um 21 km/h überschritten.\n\nGeldstrafe: € 70,00\nIBAN AT26 4510 0000 0260 4913\nDie Strafe ist binnen vier Wochen ab Zustellung zu bezahlen.\n\nRechtsmittelbelehrung:\nSie können gegen diese Strafverfügung Einspruch binnen zwei Wochen ab Zustellung erheben."
+}

@@ -1,0 +1,28 @@
+{
+  "titel": "Einkommensteuerbescheid 2025",
+  "absender": "Finanzamt Salzach-Mitte",
+  "art": "behoerde",
+  "quelle": "scan",
+  "eingang": "2026-11-11T11:40",
+  "datum": "2026-11-09",
+  "worum": "Nachforderung für 2025",
+  "stand": "gelesen",
+  "betraege": [
+    {
+      "was": "Nachforderung",
+      "betrag": 412,
+      "faellig": "2026-12-18",
+      "iban": "AT51 6000 0000 7731 8806",
+      "stelle": "Die Einkommensteuer für 2025 wird mit € 412,00 festgesetzt (Nachforderung)."
+    }
+  ],
+  "fristen": [
+    {
+      "was": "Beschwerde",
+      "datum": "2026-12-11",
+      "grundlage": "ein Monat ab Zustellung am 11.11.2026",
+      "stelle": "Die Beschwerde ist innerhalb eines Monats ab Zustellung beim Finanzamt einzubringen."
+    }
+  ],
+  "text": "Einkommensteuerbescheid 2025\nZugestellt am 11.11.2026\n\nDie Einkommensteuer für 2025 wird mit € 412,00 festgesetzt (Nachforderung).\nDie Nachforderung ist am 18.12.2026 fällig.\nZahlung auf IBAN AT51 6000 0000 7731 8806, Verwendungszweck: StNr 91-123/4567 E2025.\n\nRechtsmittelbelehrung:\nGegen diesen Bescheid ist das Rechtsmittel der Beschwerde zulässig.\nDie Beschwerde ist innerhalb eines Monats ab Zustellung beim Finanzamt einzubringen."
+}

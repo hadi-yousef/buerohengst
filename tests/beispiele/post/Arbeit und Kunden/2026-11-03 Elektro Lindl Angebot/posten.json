@@ -1,0 +1,25 @@
+{
+  "titel": "Angebot Wallbox 11 kW",
+  "absender": "Elektro Lindl",
+  "art": "arbeit",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-03T10:05",
+  "stand": "gelesen",
+  "worum": "Wallbox mit Montage, gilt bis 03.12.",
+  "betraege": [
+    {
+      "was": "Angebot",
+      "betrag": 1180,
+      "stelle": "Angebotssumme: € 1.180,00"
+    }
+  ],
+  "fristen": [
+    {
+      "was": "Angebot gilt",
+      "datum": "2026-12-03",
+      "stelle": "Das Angebot gilt bis 03.12.2026."
+    }
+  ],
+  "text": "Sehr geehrter Herr Mustermann,\n\nwie besprochen unser Angebot für die Wallbox 11 kW samt Montage.\nAngebotssumme: € 1.180,00\nDas Angebot gilt bis 03.12.2026.\n\nElektro Lindl"
+}

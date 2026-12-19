@@ -1,0 +1,17 @@
+{
+  "titel": "Ihr Paket kommt am Montag",
+  "absender": "Versandhaus Weber",
+  "art": "bestellung",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-04T17:44",
+  "stand": "gelesen",
+  "termine": [
+    {
+      "was": "Zustellung",
+      "datum": "2026-11-16",
+      "stelle": "wird am Montag, 16.11.2026, zugestellt"
+    }
+  ],
+  "text": "Gute Nachricht: Ihre Bestellung 55-1209 (Werkzeugkoffer)\nwird am Montag, 16.11.2026, zugestellt."
+}

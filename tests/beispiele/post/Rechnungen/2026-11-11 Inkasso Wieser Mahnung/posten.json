@@ -1,0 +1,21 @@
+{
+  "titel": "2. Mahnung Rechnung 4471",
+  "absender": "Inkassobüro Wieser",
+  "absender_zeile": "Brief, Bahnhofstraße 12, Talheim",
+  "art": "rechnung",
+  "quelle": "brief",
+  "eingang": "2026-11-11T10:20",
+  "datum": "2026-11-09",
+  "worum": "Mahnung für die Rechnung 4471 von Sport Huber, mit Mahnspesen",
+  "stand": "gelesen",
+  "betraege": [
+    {
+      "was": "Mahnbetrag",
+      "betrag": 54.9,
+      "faellig": "2026-11-13",
+      "iban": "AT68 1953 0000 0447 1120",
+      "stelle": "Offener Betrag samt Mahnspesen: € 54,90"
+    }
+  ],
+  "text": "2. MAHNUNG\n\nSehr geehrter Herr Mustermann,\n\ntrotz unserer Erinnerung ist die Rechnung 4471 unseres Auftraggebers Sport Huber noch offen.\nOffener Betrag samt Mahnspesen: € 54,90\nBitte zahlen Sie bis 13.11.2026 auf IBAN AT68 1953 0000 0447 1120.\n\nInkassobüro Wieser"
+}

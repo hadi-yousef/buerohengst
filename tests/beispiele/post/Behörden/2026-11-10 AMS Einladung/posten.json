@@ -1,0 +1,21 @@
+{
+  "titel": "Einladung Beratungsgespräch",
+  "absender": "AMS Talheim",
+  "absender_zeile": "noreply@ams.example",
+  "art": "behoerde",
+  "quelle": "mail",
+  "konto": "gmail",
+  "eingang": "2026-11-10T09:05",
+  "worum": "Pflichttermin, Lichtbildausweis mitnehmen",
+  "stand": "im-kalender",
+  "termine": [
+    {
+      "was": "Beratungsgespräch",
+      "datum": "2026-11-24",
+      "uhr": "09:30",
+      "ort": "Zimmer 214",
+      "stelle": "am Dienstag, 24.11.2026, um 09:30 Uhr"
+    }
+  ],
+  "text": "Sehr geehrter Herr Mustermann,\n\nwir laden Sie zu einem Beratungsgespräch am Dienstag, 24.11.2026, um 09:30 Uhr\nin unsere Geschäftsstelle, Zimmer 214, ein.\nBitte bringen Sie einen Lichtbildausweis mit.\n\nMit freundlichen Grüßen\nIhr AMS-Team"
+}

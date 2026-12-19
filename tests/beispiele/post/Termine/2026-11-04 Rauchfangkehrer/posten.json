@@ -1,0 +1,17 @@
+{
+  "titel": "Überprüfung der Feuerstätte",
+  "absender": "Rauchfangkehrer Moser",
+  "art": "termin",
+  "quelle": "brief",
+  "eingang": "2026-11-04T13:10",
+  "stand": "gelesen",
+  "termine": [
+    {
+      "was": "Rauchfangkehrer",
+      "datum": "2026-11-26",
+      "uhr": "07:30",
+      "stelle": "am Donnerstag, 26.11.2026, ab 07:30 Uhr"
+    }
+  ],
+  "text": "Sehr geehrter Kunde,\n\nwir kommen am Donnerstag, 26.11.2026, ab 07:30 Uhr zur jährlichen Überprüfung.\nBitte sorgen Sie für Zugang zum Heizraum.\n\nRauchfangkehrermeister Moser"
+}
